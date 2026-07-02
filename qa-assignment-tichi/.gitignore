@@ -1,0 +1,21 @@
+# Pytest & Playwright
+.pytest_cache/
+reports/
+screenshots/
+evidence/videos_or_traces/*.zip
+evidence/videos_or_traces/*.webm
+__pycache__/
+*.pyc
+
+# Environment & Virtual Env
+.env
+venv/
+.venv/
+Env/
+ENV/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp

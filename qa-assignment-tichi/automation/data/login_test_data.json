@@ -1,0 +1,13 @@
+{
+  "invalid_emails": [
+    "test@com"
+  ],
+  "unregistered_user": {
+    "email": "qa.unregistered.user.999@test.com",
+    "password": "Password@123"
+  },
+  "wrong_password_user": {
+    "email": "qa.tichi.valid@test.com",
+    "password": "WrongPassword999!"
+  }
+}
